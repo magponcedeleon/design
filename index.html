@@ -85,25 +85,25 @@
           Hi, I'm Magdalena. Welcome to my creative portfolio.
         </h1>
         <p class="text-lg sm:text-xl text-stone-600 max-w-2xl leading-relaxed">
-          Visual designer and web developer specializing in brand identity, packaging, photo retouching, and motion graphics.
+          Visual designer and web developer specializing in brand identity, packaging, photo and video editing, and motion graphics.
         </p>
 
         <!-- Skill Badges Wrapper -->
         <div class="flex flex-wrap gap-3 pt-2">
-          <!-- Adobe Illustrator -->
-          <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
-            <span class="w-7 h-7 rounded-md bg-[#330000] text-[#FF9A00] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
-              Ai
-            </span>
-            <span class="text-sm font-medium text-stone-700">Illustrator</span>
-          </div>
-
           <!-- Adobe Photoshop -->
           <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
             <span class="w-7 h-7 rounded-md bg-[#001E36] text-[#31A8FF] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
               Ps
             </span>
             <span class="text-sm font-medium text-stone-700">Photoshop</span>
+          </div>
+
+          <!-- Adobe Illustrator -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
+            <span class="w-7 h-7 rounded-md bg-[#330000] text-[#FF9A00] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
+              Ai
+            </span>
+            <span class="text-sm font-medium text-stone-700">Illustrator</span>
           </div>
 
           <!-- Adobe Lightroom -->
@@ -114,7 +114,15 @@
             <span class="text-sm font-medium text-stone-700">Lightroom</span>
           </div>
 
-          <!-- Adobe After Effects (Motion) -->
+          <!-- Adobe Premiere Pro -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
+            <span class="w-7 h-7 rounded-md bg-[#00005B] text-[#9999FF] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
+              Pr
+            </span>
+            <span class="text-sm font-medium text-stone-700">Premiere Pro</span>
+          </div>
+
+          <!-- Adobe After Effects -->
           <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
             <span class="w-7 h-7 rounded-md bg-[#00005B] text-[#9999FF] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
               Ae
@@ -122,7 +130,7 @@
             <span class="text-sm font-medium text-stone-700">After Effects</span>
           </div>
 
-          <!-- Web Development (HTML / CSS / JS) -->
+          <!-- Web Development -->
           <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
             <span class="w-7 h-7 rounded-md bg-stone-900 text-amber-400 font-mono font-bold text-xs flex items-center justify-center">
               &lt;/&gt;
@@ -275,9 +283,9 @@
   </section>
 
   <!-- =========================================================
-       SECTION 3: CAMPAIGN MOCKUP (LIGHT - bg-stone-50)
+       SECTION 3: CAMPAIGN MOCKUP (LIGHT - bg-white)
        ========================================================= -->
-  <section id="campaign" class="w-full bg-stone-50 border-b border-stone-200">
+  <section id="campaign" class="w-full bg-white border-b border-stone-200/80">
     <!-- Full-bleed split grid: 1 column on phone, 2 equal halves (50% / 50%) on desktop -->
     <div class="w-full grid grid-cols-1 lg:grid-cols-2 min-h-[75vh]">
       
@@ -297,23 +305,44 @@
             Mockup Presentation
           </h2>
           <p class="text-base sm:text-lg text-stone-600 leading-relaxed">
-            For this campaign, I was responsible for creating the visual mockup of the design, translating the creative concept into realistic placements to show how the campaign lives in real-world environments.
+            For this campaign, I was responsible for creating the visual mockup of the design from @charlyclements, translating the creative concept into realistic placements to show how the campaign lives in real-world environments.
           </p>
+
+          <!-- Tools Used Badges -->
+          <div class="pt-1">
+            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-2.5">
+              Tools Used
+            </p>
+            <div class="flex flex-wrap gap-2.5">
+              <!-- Adobe Photoshop -->
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
+                <span class="w-7 h-7 rounded-md bg-[#001E36] text-[#31A8FF] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
+                  Ps
+                </span>
+                <span class="text-sm font-medium text-stone-700">Photoshop</span>
+              </div>
+
+              <!-- Adobe Illustrator -->
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
+                <span class="w-7 h-7 rounded-md bg-[#330000] text-[#FF9A00] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
+                  Ai
+                </span>
+                <span class="text-sm font-medium text-stone-700">Illustrator</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
     </div>
   </section>
 
- 
   <!-- =========================================================
-       SECTION 4: PHOTOSHOP BEFORE & AFTER SHOWCASE (LIGHT - bg-stone-50)
+       SECTION 4: PHOTOSHOP BEFORE & AFTER SHOWCASE (LIGHT - bg-stone-100)
        ========================================================= -->
-  <section id="photoshop-retouch" class="w-full py-24 md:py-32 px-6 md:px-12 bg-stone-50 border-b border-stone-200">
+  <section id="photoshop-retouch" class="w-full py-24 md:py-32 px-6 md:px-12 bg-stone-100 border-b border-stone-200">
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
       
-      
-
       <!-- Left Column: Title & Photoshop Commentary -->
       <div class="order-2 lg:order-1 lg:col-span-5 space-y-6 reveal">
         <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-stone-950">
@@ -323,6 +352,22 @@
           <p>
             In this retouching project, I used Adobe Photoshop to transform the original portrait while preserving original details.
           </p>
+        </div>
+
+        <!-- Tools Used Badge -->
+        <div class="pt-1">
+          <p class="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-2.5">
+            Tools Used
+          </p>
+          <div class="flex flex-wrap gap-2.5">
+            <!-- Adobe Photoshop -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white border border-stone-200/90 shadow-sm">
+              <span class="w-7 h-7 rounded-md bg-[#001E36] text-[#31A8FF] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
+                Ps
+              </span>
+              <span class="text-sm font-medium text-stone-700">Photoshop</span>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -392,7 +437,7 @@
     </div>
   </section>
 
-<!-- =========================================================
+  <!-- =========================================================
        SECTION 5: SNOWBOARD SESSION VIDEO (DARK - bg-stone-900)
        ========================================================= -->
   <section id="snowboard-session" class="w-full py-24 md:py-32 px-6 md:px-12 bg-stone-900 text-white border-b border-stone-800">
@@ -426,16 +471,31 @@
         <p class="text-base sm:text-lg text-stone-300 leading-relaxed">
           Edited in Adobe Premiere Pro, this snowboard edit captures the energy of the 2026/27 winter season in St. Anton am Arlberg, Austria.
         </p>
-      </div>
 
+        <!-- Tools Used Badge -->
+        <div class="pt-1">
+          <p class="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-2.5">
+            Tools Used
+          </p>
+          <div class="flex flex-wrap gap-2.5">
+            <!-- Adobe Premiere Pro -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-stone-800/90 border border-stone-700/80 shadow-sm">
+              <span class="w-7 h-7 rounded-md bg-[#00005B] text-[#9999FF] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
+                Pr
+              </span>
+              <span class="text-sm font-medium text-stone-200">Premiere Pro</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
     </div>
   </section>
 
   <!-- =========================================================
-       SECTION 6: MOTION EFFECTS (DARK - bg-stone-900)
+       SECTION 6: MOTION EFFECTS (DARKEST - bg-stone-950)
        ========================================================= -->
-  <section id="motion" class="w-full py-24 md:py-32 px-6 md:px-12 bg-stone-900 text-white border-b border-stone-800">
+  <section id="motion" class="w-full py-24 md:py-32 px-6 md:px-12 bg-stone-950 text-white border-b border-stone-800/80">
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
       
       <!-- Left Column: Title & Description -->
@@ -446,6 +506,22 @@
         <p class="text-base sm:text-lg text-stone-300 leading-relaxed">
           An animated motion study exploring lighting transitions and clean shadow movement to bring static graphics to life.
         </p>
+
+        <!-- Tools Used Badge -->
+        <div class="pt-1">
+          <p class="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-2.5">
+            Tools Used
+          </p>
+          <div class="flex flex-wrap gap-2.5">
+            <!-- Adobe After Effects -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-stone-800/90 border border-stone-700/80 shadow-sm">
+              <span class="w-7 h-7 rounded-md bg-[#00005B] text-[#9999FF] font-sans font-bold text-xs flex items-center justify-center tracking-tight">
+                Ae
+              </span>
+              <span class="text-sm font-medium text-stone-200">After Effects</span>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- Right Column: Cinema-Framed Video Showcase -->
@@ -469,9 +545,9 @@
   </section>
 
   <!-- =========================================================
-       SECTION 7: LET'S CONNECT (FOOTER - bg-stone-950)
+       SECTION 7: LET'S CONNECT (FOOTER - bg-stone-900)
        ========================================================= -->
-  <footer id="contact" class="w-full py-24 md:py-32 px-6 md:px-12 bg-stone-950 text-white">
+  <footer id="contact" class="w-full py-24 md:py-32 px-6 md:px-12 bg-stone-900 text-white">
     <div class="max-w-4xl mx-auto text-center space-y-8 reveal">
       <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
         Let’s create something together.
@@ -484,21 +560,21 @@
       <div class="pt-4 flex flex-col items-center justify-center">
         <a 
           href="mailto:poncedeleon.magdalena.s@gmail.com" 
-          class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-all duration-200 shadow-lg hover:-translate-y-0.5 active:translate-y-0"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-5 sm:px-7 py-3.5 rounded-xl bg-amber-500 text-stone-950 font-bold text-xs sm:text-sm hover:bg-amber-400 transition-all duration-200 shadow-lg hover:-translate-y-0.5 active:translate-y-0"
         >
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <svg class="w-5 h-5 sm:w-4 sm:h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
           </svg>
-          poncedeleon.magdalena.s@gmail.com
+          <span class="truncate">poncedeleon.magdalena.s@gmail.com</span>
         </a>
-        <p class="text-xs text-stone-500 mt-3 text-center">
+        <p class="text-xs text-stone-400 mt-3 text-center">
           Clicking the address opens your email app with a new message ready to send.
         </p>
       </div>
 
-      <div class="pt-16 border-t border-stone-900 text-xs text-stone-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="pt-16 border-t border-stone-800 text-xs text-stone-400 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p>© 2026 Magdalena Ponce de León. All rights reserved.</p>
-        <a href="#hero" class="text-stone-400 hover:text-white transition">Back to top ↑</a>
+        <a href="#hero" class="text-stone-300 hover:text-white transition">Back to top ↑</a>
       </div>
     </div>
   </footer>
